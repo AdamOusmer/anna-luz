@@ -1,0 +1,22 @@
+---
+import cutFont from '../assets/fonts/AnnaLuz-Cut.woff2?url'
+import siteStyles from '../styles/site.css?url'
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="Explore Anna Luz, a variable sans from Luzir Studio. Try all three numeral styles and download the family for desktop and web." />
+    <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+    <title>Anna Luz • Luzir Studio</title>
+    <link rel="preload" href={cutFont} as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href={siteStyles} />
+  </head>
+  <body>
+    <slot />
+    <script>
+      import '../script/scroll.js'
+    </script>
+  </body>
+</html>
